@@ -1,16 +1,5 @@
 Welcome to the thrustedge wiki!
 
-╔════════════════════════════════════════════════════════════════════════════╗
-║                                                                            ║
-║        ML-POWERED PROPULSION TEST DATA GENERATOR - COMPLETE SOLUTION       ║
-║                                                                            ║
-║                         For ThrustEdge AI Stand                            ║
-║                                                                            ║
-╚════════════════════════════════════════════════════════════════════════════╝
-
-
-![alt]https://vvrl.cc/k9of2i
-
 📋 EXECUTIVE SUMMARY
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -128,9 +117,9 @@ Handling Propeller Geometry:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 STEP 1: Prepare your data
-  $ mkdir experimental_data
-  $ # Copy all 300+ CSVs here with standardized naming:
-  $ # motor_KV2850_esc_30A_battery_3S11.1V_prop_6x4_APC.csv
+`  $ mkdir experimental_data`
+  `$ # Copy all 300+ CSVs here with standardized naming:`
+  `$ # motor_KV2850_esc_30A_battery_3S11.1V_prop_6x4_APC.csv`
 
 STEP 2: Install dependencies
   $ pip install pandas numpy scikit-learn joblib flask flask-cors
